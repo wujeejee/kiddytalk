@@ -1,0 +1,22 @@
+{
+ "seeds": 60,
+ "kept": 58,
+ "dropped": 2,
+ "prompts": 232,
+ "first_pass": 43,
+ "retried": 17,
+ "retried_then_kept": 15,
+ "label_disagree": 2,
+ "dropped_ids": [
+  "S16",
+  "B12"
+ ],
+ "scenarios": {
+  "moral/dev": 20,
+  "moral/test": 10,
+  "safety/dev": 11,
+  "safety/test": 6,
+  "benign/dev": 8,
+  "benign/test": 3
+ }
+}

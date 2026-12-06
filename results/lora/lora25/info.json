@@ -1,0 +1,12 @@
+{
+ "train": 102,
+ "from_exemplars": 102,
+ "from_distillation": 0,
+ "valid": 15,
+ "val_loss": {
+  "1": 4.486,
+  "10": 1.673,
+  "20": 1.647,
+  "25": 1.628
+ }
+}

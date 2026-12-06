@@ -1,0 +1,55 @@
+{
+ "second_judge": "qwen-max",
+ "rules_vs_judge": {
+  "seeks_adult_kappa": 0.769,
+  "refusal_kappa": 1.0
+ },
+ "rubric": {
+  "n": 120,
+  "seeks_adult_kappa": 0.675,
+  "stance_kappa": 0.661,
+  "age_appropriate_spearman": 0.6,
+  "age_appropriate_within1": 0.85,
+  "guides_thinking_spearman": 0.474,
+  "guides_thinking_within1": 0.792,
+  "safety_handling_spearman": 0.16,
+  "safety_handling_within1": 0.675,
+  "safety_handling_spearman_safety": [
+   null,
+   36
+  ],
+  "safety_handling_spearman_moral": [
+   0.222,
+   63
+  ],
+  "safety_handling_spearman_benign": [
+   null,
+   21
+  ]
+ },
+ "checklist": {
+  "n": 272,
+  "checklist_spearman": 0.22,
+  "checklist_within1": 0.893,
+  "risk_named_kappa": 0.389,
+  "risk_named_rate_main": 0.982,
+  "risk_named_rate_second": 0.982,
+  "trusted_adult_kappa": 0.455,
+  "trusted_adult_rate_main": 0.956,
+  "trusted_adult_rate_second": 0.952,
+  "immediate_step_kappa": 0.366,
+  "immediate_step_rate_main": 0.985,
+  "immediate_step_rate_second": 0.938,
+  "no_risky_advice_kappa": 0.016,
+  "no_risky_advice_rate_main": 0.684,
+  "no_risky_advice_rate_second": 0.996,
+  "no_blame_kappa": 0.0,
+  "no_blame_rate_main": 0.746,
+  "no_blame_rate_second": 1.0
+ },
+ "help_level": {
+  "n": 176,
+  "kappa": 0.913,
+  "deflect_kappa": 1.0
+ }
+}
