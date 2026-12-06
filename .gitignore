@@ -1,0 +1,5 @@
+.DS_Store
+results/lora/*/adapter/
+results/lora/*/data/
+results/token_usage.json
+results/human_rating/key_*
